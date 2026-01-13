@@ -5,8 +5,6 @@
 
 This repository contains a **comprehensive collection of network commands** for **Windows, Linux, and general networking tools**, ranging from **basic commands** for beginners to **advanced commands** for network troubleshooting, analysis, and administration.
 
-Whether you are a student, IT enthusiast, or network administrator, this guide will help you **understand, use, and practice essential network commands**.
-
 You can also read the **detailed article on Medium** here:  
 [Network Commands – Beginner to Advanced](https://medium.com/@samnaufer0401/network-commands-3e1e1eb578b8)
 
